@@ -1,0 +1,394 @@
+/* ==========================================================================
+   67餐厅 · 菜品 / 详情 / 酒水 / 其他服务 页面样式 (menu.css)
+   ========================================================================== */
+
+/* 筛选与搜索工具条 */
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg-surface);
+  padding: 18px 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--color-primary);
+  color: #FFFDF9;
+  border-color: var(--color-primary);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 240px;
+}
+
+.search-box input,
+.search-box select {
+  width: 100%;
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--text-main);
+  outline: none;
+}
+
+.search-box input:focus,
+.search-box select:focus {
+  border-color: var(--color-primary);
+  background: var(--bg-surface);
+}
+
+/* 推荐主菜网格 */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.dish-rich-card {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.dish-rich-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-subtle);
+}
+
+.dish-rich-media {
+  position: relative;
+  min-height: 240px;
+  background: #EAE2D6;
+}
+
+.dish-rich-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-rich-body {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dish-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dish-rich-body h3 {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  margin-bottom: 6px;
+}
+
+.dish-origin-snippet {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.ingredient-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.ingredient-chip {
+  font-size: 0.78rem;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--bg-soft);
+  color: var(--text-secondary);
+}
+
+.dish-rich-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+.fav-btn {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.fav-btn.active {
+  background: rgba(168, 40, 32, 0.1);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* 菜品详情页 */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 40px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 48px;
+}
+
+.detail-image-box {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  height: 420px;
+  background: #EAE2D6;
+}
+
+.detail-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-info h1 {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  margin: 10px 0 4px;
+}
+
+.detail-en {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.detail-price-bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 18px;
+  background: var(--bg-page);
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--color-primary);
+  margin-bottom: 20px;
+}
+
+.detail-block {
+  margin-bottom: 20px;
+}
+
+.detail-block h3 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.detail-block p {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+.ingredients-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.ingredients-list li {
+  background: var(--bg-soft);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.chef-tip-box {
+  background: rgba(196, 154, 82, 0.12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+/* 酒水饮料与甜点主食卡片网格 */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.catalog-card-img {
+  height: 215px;
+  overflow: hidden;
+  background: #EAE2D6;
+  position: relative;
+}
+
+.catalog-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .catalog-card-img img {
+  transform: scale(1.06);
+}
+
+.temp-pill {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: rgba(30, 27, 24, 0.78);
+  color: #FFFDF9;
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.catalog-card-body {
+  padding: 20px;
+}
+
+.catalog-card-body h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+.catalog-card-body p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.pairing-note {
+  font-size: 0.83rem;
+  color: #7D5B20;
+  background: rgba(196, 154, 82, 0.12);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+}
+
+/* 包厢与宴席服务 */
+.banquet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.banquet-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.banquet-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  margin-bottom: 8px;
+}
+
+.banquet-cap {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.banquet-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-subtle);
+  color: var(--text-muted);
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 980px) {
+  .menu-grid,
+  .detail-layout,
+  .catalog-grid,
+  .banquet-grid {
+    grid-template-columns: 1fr;
+  }
+  .dish-rich-card {
+    grid-template-columns: 1fr;
+  }
+  .dish-rich-media {
+    height: 220px;
+  }
+}

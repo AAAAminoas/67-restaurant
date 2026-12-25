@@ -1,0 +1,258 @@
+/* ==========================================================================
+   67餐厅 · 会员预约须知页样式 (css/rules.css)
+   黑金宣纸契约美学：朱砂印章 × 篆刻序号 × 肃穆仪式感
+   ========================================================================== */
+
+.rules-banner {
+  background: linear-gradient(135deg, #14110F 0%, #241916 55%, #1A1614 100%);
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.rules-intro-strip {
+  background: linear-gradient(90deg, rgba(168, 40, 32, 0.08), rgba(196, 154, 82, 0.14), rgba(168, 40, 32, 0.08));
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.rules-intro-strip p {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 2px;
+}
+
+.rules-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 920px;
+  margin: 0 auto 48px;
+}
+
+.rule-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 28px;
+  align-items: center;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  border-left: 5px solid var(--color-primary);
+  padding: 32px 34px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.rule-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-gold);
+}
+
+.rule-card::after {
+  content: attr(data-num);
+  position: absolute;
+  right: 24px;
+  bottom: -18px;
+  font-family: var(--font-serif);
+  font-size: 7rem;
+  font-weight: 700;
+  color: rgba(196, 154, 82, 0.09);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.rule-num-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px dashed var(--border-subtle);
+  padding-right: 20px;
+}
+
+.rule-seal-num {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #A82820, #7E1B15);
+  color: #FFF9F2;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(168, 40, 32, 0.28);
+  border: 1.5px solid rgba(255, 224, 180, 0.4);
+  margin-bottom: 8px;
+}
+
+.rule-code {
+  font-size: 0.74rem;
+  letter-spacing: 2px;
+  color: var(--color-gold);
+  font-weight: 600;
+}
+
+.rule-body {
+  position: relative;
+  z-index: 1;
+}
+
+.rule-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.rule-head-row h2 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  color: var(--text-main);
+  letter-spacing: 1px;
+}
+
+.rule-content {
+  font-size: 1.04rem;
+  color: var(--text-main);
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
+
+.rule-highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: #7D5B20;
+  background: rgba(196, 154, 82, 0.14);
+  border: 1px solid rgba(196, 154, 82, 0.34);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+}
+
+/* 契约签署确认框 */
+.pledge-box {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  background: linear-gradient(145deg, #211C19, #1A1714);
+  color: #FAF6F0;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(196, 154, 82, 0.45);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.pledge-box h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--color-gold-light);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.pledge-desc {
+  font-size: 0.94rem;
+  color: rgba(250, 246, 240, 0.78);
+  margin-bottom: 22px;
+}
+
+.pledge-check-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(196, 154, 82, 0.28);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #FFFDF9;
+}
+
+.pledge-check-label input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pledge-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pledge-stamp {
+  position: absolute;
+  right: 36px;
+  top: 28px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 3px double rgba(217, 83, 79, 0.85);
+  color: rgba(235, 100, 92, 0.92);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(-16deg) scale(1.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pledge-stamp.signed {
+  transform: rotate(-16deg) scale(1);
+  opacity: 1;
+}
+
+.pledge-status-text {
+  font-size: 0.9rem;
+  color: var(--color-gold-light);
+}
+
+@media (max-width: 720px) {
+  .rule-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 20px;
+  }
+  .rule-num-column {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 14px;
+    border-right: none;
+    border-bottom: 1px dashed var(--border-subtle);
+    padding-right: 0;
+    padding-bottom: 14px;
+  }
+  .pledge-box {
+    padding: 26px 20px;
+  }
+  .pledge-stamp {
+    position: static;
+    margin-top: 16px;
+    transform: rotate(-8deg);
+  }
+}

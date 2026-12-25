@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>菜品详情 - 67餐厅</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-seal">67</span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">67餐厅</span>
+          <span class="brand-sub">Chinese Cuisine</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="dishes.html">推荐主菜</a>
+        <a href="drinks.html">酒水饮料</a>
+        <a href="services.html">其他服务</a>
+        <a href="chefs.html">厨师品牌</a>
+        <a href="about.html">品牌文化</a>
+        <a href="rules.html">预约须知</a>
+        <a href="contact.html">联系方式</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"><a href="auth.html" class="user-pill">会员登录 / 注册</a></div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="切换导航菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a>
+          <span>/</span>
+          <a href="dishes.html">推荐主菜</a>
+          <span>/</span>
+          <span id="detail-breadcrumb-name">菜品详情</span>
+        </nav>
+
+        <div class="detail-layout" id="dish-detail-container"></div>
+
+        <div class="section-header" style="margin-top:20px;">
+          <span class="section-kicker">更多佳肴</span>
+          <h2 class="section-title">同席推荐主菜</h2>
+        </div>
+        <div class="catalog-grid" id="related-dishes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">
+            <span class="brand-seal" style="width:34px;height:34px;font-size:1rem;">67</span>
+            <span>67餐厅</span>
+          </div>
+          <p style="font-size:0.9rem;line-height:1.8;">六味调和，七分火候。每一道菜肴均有源可溯、有材可依。</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">快捷导航</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">网站首页</a></li>
+            <li><a href="dishes.html">推荐主菜</a></li>
+            <li><a href="drinks.html">酒水饮料</a></li>
+            <li><a href="services.html">其他服务</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">品牌与服务</h4>
+          <ul class="footer-links">
+            <li><a href="chefs.html">厨师品牌</a></li>
+            <li><a href="about.html">品牌文化</a></li>
+            <li><a href="rules.html">会员预约须知</a></li>
+            <li><a href="contact.html">联系方式与预订</a></li>
+            <li><a href="auth.html">会员登录 / 注册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">门店名片</h4>
+          <ul class="footer-links">
+            <li>地址：<span id="footer-address">重庆市涪陵区聚贤大道67号</span></li>
+            <li>电话：<span id="footer-phone">023-6767-8867</span></li>
+            <li>邮箱：<span id="footer-email">service@restaurant67.cn</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 67餐厅 版权所有</span>
+        <span>数据驱动 · 动态读取 data/dishes.json</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data-fallback.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/dish-detail.js" defer></script>
+</body>
+</html>

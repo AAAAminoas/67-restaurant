@@ -1,0 +1,68 @@
+[
+  {
+    "id": "longjing-tea",
+    "name": "西湖狮峰明前龙井",
+    "category": "功夫茗茶",
+    "price": 68,
+    "unit": "壶（可续水）",
+    "temp": "热饮",
+    "image": "images/drink-longjing-tea.jpg",
+    "description": "采自杭州狮峰山谷清明前头茬嫩芽，汤色杏绿明亮，豆香馥郁，回甘清冽。",
+    "pairing": "百搭江南杭帮菜、清蒸鱼及龙井虾仁，清爽解腻。"
+  },
+  {
+    "id": "puer-tea",
+    "name": "十年勐海熟普洱",
+    "category": "功夫茗茶",
+    "price": 78,
+    "unit": "壶（可续水）",
+    "temp": "热饮",
+    "image": "images/drink-puer-tea.jpg",
+    "description": "云南勐海古树茶菁自然陈化十年，汤色红浓透亮，陈香醇厚，暖胃舒心。",
+    "pairing": "极佳搭配古法烤鸭、东坡肉等浓油赤酱菜肴，消食助消化。"
+  },
+  {
+    "id": "tieguanyin",
+    "name": "安溪清香铁观音",
+    "category": "功夫茗茶",
+    "price": 58,
+    "unit": "壶（可续水）",
+    "temp": "热饮",
+    "image": "images/drink-tieguanyin.jpg",
+    "description": "福建安溪高山乌龙，兰花幽香高扬，入口甘醇鲜爽，七泡有余香。",
+    "pairing": "适合佐餐川渝菜肴及中式餐后茶点。"
+  },
+  {
+    "id": "suanmeitang",
+    "name": "御膳古法熬制酸梅汤",
+    "category": "古法特调",
+    "price": 32,
+    "unit": "扎 / 750ml",
+    "temp": "冰镇 / 常温",
+    "image": "images/drink-suanmeitang.jpg",
+    "description": "遵循清宫古方，以烟熏乌梅、山楂、陈皮、洛神花、干桂花与老冰糖文火慢熬 4 小时，零添加防腐剂。",
+    "pairing": "川菜解辣神器，与水煮鱼、麻婆豆腐、宫保鸡丁相得益彰。"
+  },
+  {
+    "id": "huadiao-wine",
+    "name": "八年陈绍兴花雕黄酒",
+    "category": "中式佳酿",
+    "price": 128,
+    "unit": "壶 / 500ml",
+    "temp": "温烫 / 常温",
+    "image": "images/drink-huadiao-wine.jpg",
+    "description": "鉴湖水酿造，陶坛陈贮八年，酒液澄澈琥珀，配话梅或姜丝温热饮用，绵柔回甘。",
+    "pairing": "配蟹粉狮子头、东坡肉与江南冷盘，尽显文人雅趣。"
+  },
+  {
+    "id": "osmanthus-wine",
+    "name": "金秋桂花米露酿",
+    "category": "中式佳酿",
+    "price": 88,
+    "unit": "瓶 / 500ml",
+    "temp": "冰镇",
+    "image": "images/drink-osmanthus-wine.jpg",
+    "description": "3.5%vol 低度手工糯米清酿，浸入咸宁金桂花瓣，花香清甜、微醺不醉，深受年轻食客喜爱。",
+    "pairing": "适合闺蜜小聚、搭配甜点及清淡主菜。"
+  }
+]

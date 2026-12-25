@@ -1,0 +1,80 @@
+{
+  "desserts": [
+    {
+      "id": "mango-sago",
+      "name": "港式鲜果杨枝甘露",
+      "price": 36,
+      "unit": "盅",
+      "tag": "清凉甜润",
+      "image": "images/dessert-mango-sago.jpg",
+      "description": "选用海南凯特鲜芒现打果茸，融合红西柚果粒、晶莹西米与淡奶椰浆，酸甜清新。"
+    },
+    {
+      "id": "osmanthus-cake",
+      "name": "江南枸杞桂花拉糕",
+      "price": 28,
+      "unit": "份 / 4块",
+      "tag": "古风茶点",
+      "image": "images/dessert-osmanthus-cake.jpg",
+      "description": "晶莹剔透如琥珀，点缀宁夏红枸杞与金秋干桂花，入口弹润清凉，甜度克制。"
+    },
+    {
+      "id": "tangyuan",
+      "name": "手搓黑芝麻桂花汤圆",
+      "price": 26,
+      "unit": "碗 / 4颗",
+      "tag": "温润暖心",
+      "image": "images/dessert-tangyuan.jpg",
+      "description": "水磨糯米粉手搓外皮，内裹现炒黑芝麻猪油流心馅，配酒酿桂花清汤，软糯香甜。"
+    }
+  ],
+  "staples": [
+    {
+      "id": "yangzhou-rice",
+      "name": "金丝扬州什锦炒饭",
+      "price": 46,
+      "unit": "例",
+      "tag": "粒粒分明",
+      "image": "images/staple-yangzhou-rice.jpg",
+      "description": "隔夜东北五常米裹满土鸡蛋液猛火翻炒，配火腿丁、鲜虾仁、青豆与嫩笋丁，咸鲜蓬松。"
+    },
+    {
+      "id": "xiaolongbao",
+      "name": "鲜肉灌汤小笼包",
+      "price": 38,
+      "unit": "笼 / 6只",
+      "tag": "现包现蒸",
+      "image": "images/staple-xiaolongbao.jpg",
+      "description": "手工擀制 18 褶薄皮，包入猪皮冻与鲜猪前腿肉，轻提不破，咬开满口鲜美肉汁。"
+    },
+    {
+      "id": "dandan-noodles",
+      "name": "成都老味担担面",
+      "price": 24,
+      "unit": "碗",
+      "tag": "川味经典",
+      "image": "images/staple-dandan-noodles.jpg",
+      "description": "手工碱水细面搭配现炒芽菜肉臊、秘制红油与芝麻酱，麻辣鲜香，一碗回味无穷。"
+    }
+  ],
+  "banquets": [
+    {
+      "name": "宋韵私密雅厢（6间）",
+      "capacity": "可容纳 6 - 16 位贵宾",
+      "features": "独立茶歇区、专属侍茶服务、免费定制宴席菜单与贺卡，无额外包厢费。",
+      "booking": "建议提前 24 小时致电或在线预订。"
+    },
+    {
+      "name": "家宴 / 寿宴 / 谢师宴定制",
+      "capacity": "支持 2 - 8 桌主题合菜",
+      "features": "行政总厨一对一沟通口味忌口，免费赠送长寿面或中式喜庆摆台布置。",
+      "booking": "可通过“联系方式”页面提交预订需求。"
+    },
+    {
+      "name": "午后东方茶歇",
+      "capacity": "每日 14:30 - 17:00",
+      "features": "提供精选单枞/龙井/熟普与四宫格手工茶点拼盘，适合商务轻谈与朋友小叙。",
+      "booking": "免预约直接到店，会员享茶点 88 折。"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>67餐厅 · 陆离百味，柒时雅宴 | 中式特色餐馆</title>
+  <meta name="description" content="67餐厅是一家秉承“六味调和，七分火候”理念的特色中餐馆，为您呈现招牌中式主菜、功夫茗茶佳酿、手工甜点主食与名厨匠心。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/showcase.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-seal">67</span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">67餐厅</span>
+          <span class="brand-sub">Chinese Cuisine</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="dishes.html">推荐主菜</a>
+        <a href="drinks.html">酒水饮料</a>
+        <a href="services.html">其他服务</a>
+        <a href="chefs.html">厨师品牌</a>
+        <a href="about.html">品牌文化</a>
+        <a href="rules.html">预约须知</a>
+        <a href="contact.html">联系方式</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="auth-slot">
+          <a href="auth.html" class="user-pill">会员登录 / 注册</a>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="切换导航菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 主视觉 Hero -->
+    <section class="hero" style="background-image: url('images/hero-banquet.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-seal-tag">始于 2018 · 东方食韵中餐馆</span>
+        <h1>陆离百味 · 柒时雅宴</h1>
+        <p class="hero-lead">
+          67餐厅取意“六味调和，七分火候”。严选山海时令鲜材，融汇江南杭帮、川渝风味、京鲁名肴与粤式鲜味，邀您共赴一场有温度的中华至味之约。
+        </p>
+        <div class="hero-actions">
+          <a href="dishes.html" class="btn btn-primary">探索招牌主菜</a>
+          <a href="contact.html#reservation" class="btn btn-light">预约雅座包厢</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 品牌亮点数据条 -->
+    <section class="stats-strip">
+      <div class="container">
+        <div class="stats-grid" id="home-stats"></div>
+      </div>
+    </section>
+
+    <!-- 品牌故事简介 -->
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img src="images/interior-hall.jpg" alt="67餐厅宋韵雅座大厅">
+          <span class="story-caption">松烟雅座 · 闹中取静的东方食境</span>
+        </div>
+        <div class="story-text">
+          <span class="section-kicker">品牌渊源</span>
+          <h2>六味调和，七分火候</h2>
+          <p id="home-story-short">
+            “67餐厅”坚持每日清晨直采山海鲜蔬，沿用古法吊汤与明火猛灶工艺，让每一道中式佳肴既有传统烟火气，又不失雅致格调。
+          </p>
+          <div class="story-pillars">
+            <div class="pillar-box">
+              <strong>产地溯源</strong>
+              <span>每日鲜活直达</span>
+            </div>
+            <div class="pillar-box">
+              <strong>古法明火</strong>
+              <span>现点现烹锅气</span>
+            </div>
+            <div class="pillar-box">
+              <strong>名厨主理</strong>
+              <span>二十年匠心掌勺</span>
+            </div>
+          </div>
+          <a href="about.html" class="btn btn-outline">深入了解67餐厅</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 招牌菜品 3D 滚轮景深赏味展台 -->
+    <section class="depth-showcase-section" id="signature-showcase">
+      <div class="container">
+        <div class="depth-showcase-header">
+          <div>
+            <span class="section-kicker">招牌菜表 · 景深赏味</span>
+            <h2>一滚一味 · 招牌主菜由远及近</h2>
+          </div>
+          <div class="depth-wheel-hint">
+            <span class="depth-wheel-icon" aria-hidden="true"></span>
+            <span>鼠标滚轮每滑一下，放出一道招牌主菜</span>
+          </div>
+        </div>
+
+        <div class="depth-stage-shell" id="dish-depth-showcase" tabindex="0" aria-label="招牌菜品滚轮景深展台">
+          <div class="depth-stage-viewport"></div>
+          <button type="button" class="depth-nav-btn depth-nav-prev" aria-label="上一道菜">‹</button>
+          <button type="button" class="depth-nav-btn depth-nav-next" aria-label="下一道菜">›</button>
+        </div>
+
+        <div class="depth-dots-bar" id="depth-dots-bar"></div>
+      </div>
+    </section>
+
+    <!-- 酒水茶饮与甜点主食双栏速览 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">茶酒与雅点</span>
+          <h2 class="section-title">佳酿茗茶 · 餐后甜点与主食</h2>
+          <p class="section-desc">好菜配好茶，从明前龙井、古法酸梅汤到现蒸灌汤小笼包与桂花拉糕，圆满整席体验。</p>
+        </div>
+        <div class="feature-split-grid">
+          <div class="feature-panel">
+            <div class="feature-panel-head">
+              <h3>酒水饮料精选</h3>
+              <a href="drinks.html" class="btn btn-outline btn-sm">查看全部饮品</a>
+            </div>
+            <div id="home-mini-drinks"></div>
+          </div>
+          <div class="feature-panel">
+            <div class="feature-panel-head">
+              <h3>甜点与主食供应</h3>
+              <a href="services.html" class="btn btn-outline btn-sm">查看其他服务</a>
+            </div>
+            <div id="home-mini-services"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 食客口碑 -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">食客口碑</span>
+          <h2 class="section-title">来自八方来客的真实赞誉</h2>
+        </div>
+        <div class="reviews-grid" id="home-reviews"></div>
+      </div>
+    </section>
+
+    <!-- 底部预订号召 -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>雅座已备，静候君临</h2>
+        <p>支持散座预订、宋韵私密雅厢及家宴定制，欢迎提前致电或在线预约席位。</p>
+        <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+          <a href="contact.html#reservation" class="btn btn-gold">立即预约席位</a>
+          <a href="chefs.html" class="btn btn-light">认识名厨团队</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">
+            <span class="brand-seal" style="width:34px;height:34px;font-size:1rem;">67</span>
+            <span>67餐厅</span>
+          </div>
+          <p style="font-size:0.9rem;line-height:1.8;">
+            陆离百味，柒时雅宴。致力于弘扬中华传统饮食文化，为每一位食客呈现考究、温润、地道的东方佳肴。
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">快捷导航</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">网站首页</a></li>
+            <li><a href="dishes.html">推荐主菜</a></li>
+            <li><a href="drinks.html">酒水饮料</a></li>
+            <li><a href="services.html">其他服务</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">品牌与服务</h4>
+          <ul class="footer-links">
+            <li><a href="chefs.html">厨师品牌</a></li>
+            <li><a href="about.html">品牌文化</a></li>
+            <li><a href="rules.html">会员预约须知</a></li>
+            <li><a href="contact.html">联系方式与预订</a></li>
+            <li><a href="auth.html">会员登录 / 注册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">门店名片</h4>
+          <ul class="footer-links">
+            <li>地址：<span id="footer-address">重庆市涪陵区聚贤大道67号</span></li>
+            <li>电话：<span id="footer-phone">023-6767-8867</span></li>
+            <li>邮箱：<span id="footer-email">service@restaurant67.cn</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 67餐厅（SIXTY-SEVEN CHINESE CUISINE）版权所有</span>
+        <span>Web 前端开发技术课程大作业 · HTML / CSS / JS / JSON 分离架构</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data-fallback.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/showcase.js" defer></script>
+</body>
+</html>

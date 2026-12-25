@@ -1,0 +1,181 @@
+[
+  {
+    "id": "peking-duck",
+    "name": "古法枣木烤鸭",
+    "english": "Traditional Jujube-Wood Roast Duck",
+    "category": "京鲁名肴",
+    "price": 198,
+    "unit": "例 / 整只",
+    "spicy": 0,
+    "featured": true,
+    "badge": "镇店招牌",
+    "image": "images/dish-peking-duck.jpg",
+    "summary": "精选北京填鸭风干挂糖，以陈年枣木果炭明炉烤制，皮酥如琥珀，肉嫩汁丰。",
+    "origin": "渊源于南北朝宫廷炙鸭技艺，兴盛于明清京城。67餐厅沿袭传统挂炉工艺，坚持选用果香浓郁的北方枣木，经 55 分钟恒温炙烤，出炉片成 67 片标准柳叶薄片，配手工荷叶饼、山东大葱丝与自制甜面酱。",
+    "ingredients": [
+      "45天散养优质填鸭（净重2.4kg）",
+      "河北陈年干枣木炭",
+      "手工麦芽糖脆皮水",
+      "山东章丘甜葱白与脆嫩黄瓜条",
+      "古法发酵三年京味甜面酱"
+    ],
+    "chefTip": "第一口建议蘸少许白糖品尝鸭胸脆皮，感受油脂在舌尖化开的焦香；随后卷饼配葱丝黄瓜，清爽不腻。",
+    "tags": ["枣木明炉", "皮酥肉嫩", "宴客必点"]
+  },
+  {
+    "id": "dongpo-pork",
+    "name": "苏韵秘制东坡肉",
+    "english": "Braised Dongpo Pork Belly",
+    "category": "江南杭帮",
+    "price": 98,
+    "unit": "盅 / 4块",
+    "spicy": 0,
+    "featured": true,
+    "badge": "人气推荐",
+    "image": "images/dish-dongpo-pork.jpg",
+    "summary": "肥瘦相间五花方肉，不加一滴水，以五年陈绍兴花雕文火慢煨四小时，色若玛瑙。",
+    "origin": "相传为北宋文豪苏东坡主政杭州时所创，因“慢著火，少著水，火候足时它自美”的烹饪心法流传千年。67餐厅精选皮薄肉香的土猪下五花，稻草扎方，以陶盅封口慢炖，入口软糯颤巍，酒香沁骨。",
+    "ingredients": [
+      "金华生态土猪精选五花肉",
+      "五年陈酿绍兴花雕黄酒",
+      "云南古法老冰糖与头道生抽",
+      "江南鲜葱与老姜片"
+    ],
+    "chefTip": "浓稠琥珀酱汁极为下饭，推荐搭配一碗本餐厅的扬州炒饭或五常稻花香白米饭。",
+    "tags": ["花雕慢煨", "入口即化", "传统名菜"]
+  },
+  {
+    "id": "kungpao-chicken",
+    "name": "荔枝口宫保鸡丁",
+    "english": "Classic Sichuan Kung Pao Chicken",
+    "category": "川渝风味",
+    "price": 68,
+    "unit": "例",
+    "spicy": 2,
+    "featured": true,
+    "badge": "主厨严选",
+    "image": "images/dish-kungpao-chicken.jpg",
+    "summary": "大葱爆香、二荆条炝锅，呈现地道“糊辣荔枝味”，鸡腿丁滑嫩，花生酥脆。",
+    "origin": "始创于清代四川总督丁宝桢府邸，因丁公曾任太子少保（俗称“丁宫保”）而得名。正宗川味讲究“小荔枝口”，微甜微酸伴随干辣椒的焦香，67餐厅坚持现炸去皮红衣花生，起锅前撒入，确保每颗酥脆。",
+    "ingredients": [
+      "现拆生态三黄鸡琵琶腿肉",
+      "四川牧马山二荆条干辣椒",
+      "汉源大红袍贡椒",
+      "手工现炒去衣红皮花生",
+      "保宁陈醋与大葱白段"
+    ],
+    "chefTip": "大火急炒 90 秒成菜，上桌后趁热拌匀花生与鸡丁，焦香、微辣与回甘在口中层层绽放。",
+    "tags": ["糊辣荔枝味", "猛火锅气", "下饭神器"]
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "汉源青花椒麻婆豆腐",
+    "english": "Sichuan Mapo Tofu with Minced Beef",
+    "category": "川渝风味",
+    "price": 48,
+    "unit": "例",
+    "spicy": 3,
+    "featured": true,
+    "badge": "经典传承",
+    "image": "images/dish-mapo-tofu.jpg",
+    "summary": "石磨嫩豆腐配现剁黄牛肉末与三年郫县豆瓣，做到“麻、辣、烫、香、酥、嫩、鲜、活”。",
+    "origin": "起源于清同治元年成都万福桥畔陈麻婆豆腐店，是川菜最具代表性的市井名肴。本馆沿用传统“三勾芡”技法，使红油紧裹每块豆腐，出锅现磨汉源花椒面，麻辣鲜香直击味蕾。",
+    "ingredients": [
+      "每日现点石磨盐卤嫩豆腐",
+      "手剁川西黄牛上脑肉末",
+      "三年陈酿郫县红油豆瓣酱",
+      "汉源现磨青红双花椒",
+      "四川青蒜苗"
+    ],
+    "chefTip": "豆腐内部保持滚烫鲜嫩，品尝时请小心烫口，拌饭食用风味更佳。",
+    "tags": ["麻辣鲜香", "三勾芡工艺", "川菜之魂"]
+  },
+  {
+    "id": "steamed-fish",
+    "name": "古法清蒸东海鲈鱼",
+    "english": "Cantonese Steamed Sea Bass",
+    "category": "粤式鲜味",
+    "price": 128,
+    "unit": "条（约750g）",
+    "spicy": 0,
+    "featured": true,
+    "badge": "鲜活直供",
+    "image": "images/dish-steamed-fish.jpg",
+    "summary": "鲜活海鲈鱼旺火猛蒸 8 分钟，浇上自熬蔬菜蒸鱼豉油与热花生油，鲜嫩如蒜瓣。",
+    "origin": "粤菜讲究“清而不淡，鲜而不俗”，清蒸是对海鲜新鲜度的最高礼赞。67餐厅每日空运鲜活东海鲈鱼，现点现杀，精准把控 8 分钟猛火蒸汽，最大程度锁住鱼肉本真的清甜。",
+    "ingredients": [
+      "当日鲜活东海海鲈鱼",
+      "秘制十味蔬果熬制蒸鱼豉油",
+      "手切姜丝、大葱丝与红椒丝",
+      "初榨冷压花生热油"
+    ],
+    "chefTip": "鱼腹与鱼鳃处最为细嫩，建议蘸取盘底温热的蔬菜豉油享用。",
+    "tags": ["鲜活现蒸", "清淡滋补", "老少皆宜"]
+  },
+  {
+    "id": "shuizhu-fish",
+    "name": "沸腾青花椒水煮鱼",
+    "english": "Sichuan Poached Fish in Chili Oil",
+    "category": "川渝风味",
+    "price": 118,
+    "unit": "盆",
+    "spicy": 3,
+    "featured": false,
+    "badge": "热辣人气",
+    "image": "images/dish-shuizhu-fish.jpg",
+    "summary": "活鱼现片薄如蝉翼，骨汤滑嫩入味，滚油激出满盆辣椒与青花椒的奔放香气。",
+    "origin": "脱胎于重庆渝北传统江湖菜，经名厨改良后去除了多余油腻感。67餐厅坚持用鱼骨熬制乳白底汤烫煮鱼片，仅用一成精选菜籽油激香干椒，鱼片嫩滑无刺，汤底鲜麻爽口。",
+    "ingredients": [
+      "鲜活乌鱼（黑鱼）现片鱼柳",
+      "四川鲜藤椒与子弹头干辣椒",
+      "爽脆黄豆芽与嫩莴笋片",
+      "现熬浓白鱼骨高汤"
+    ],
+    "chefTip": "底菜黄豆芽与莴笋片吸饱鱼汤与椒香，清脆解腻，不容错过。",
+    "tags": ["活鱼现片", "鲜麻过瘾", "聚餐硬菜"]
+  },
+  {
+    "id": "lion-head",
+    "name": "淮扬清炖蟹粉狮子头",
+    "english": "Huaiyang Braised Crab-Roe Lion's Head Meatball",
+    "category": "江南杭帮",
+    "price": 78,
+    "unit": "位",
+    "spicy": 0,
+    "featured": false,
+    "badge": "国宴名菜",
+    "image": "images/dish-lion-head.jpg",
+    "summary": "细切粗斩五花肉融入手拆阳澄湖蟹粉，老鸡清汤慢煨三小时，汤清如镜、肉质如云。",
+    "origin": "淮扬菜代表作之一，讲究“细切粗斩”而非机器绞碎，使肉粒保持石榴籽般的弹性。辅以清甜马蹄碎与鲜香蟹粉，用清鸡汤文火炖煮，呈现出极致温润的江南滋味。",
+    "ingredients": [
+      "肥三瘦七生态猪肋条肉",
+      "手拆时令大闸蟹蟹粉",
+      "桂林鲜马蹄与嫩菜心",
+      "24小时慢吊老母鸡清汤"
+    ],
+    "chefTip": "先舀一勺清澈如茶的鸡汤润口，再用瓷勺轻舀狮子头，感受入口即化的绵密。",
+    "tags": ["手工细切", "清鲜滋润", "淮扬经典"]
+  },
+  {
+    "id": "longjing-shrimp",
+    "name": "明前龙井手剥虾仁",
+    "english": "Stir-Fried River Shrimp with Longjing Tea",
+    "category": "江南杭帮",
+    "price": 138,
+    "unit": "例",
+    "spicy": 0,
+    "featured": true,
+    "badge": "雅宴精选",
+    "image": "images/dish-longjing-shrimp.jpg",
+    "summary": "鲜活河虾每日手工现剥，佐以杭州狮峰明前龙井嫩芽快炒，玉白翠绿，茶香清雅。",
+    "origin": "杭州传统十大名菜之一，将“西湖茶韵”与“江南水产”巧妙融合。67餐厅拒绝冷冻虾仁，坚持每日清晨手剥鲜河虾，以蛋清浆锁水，滑油后配鲜泡龙井茶汤激香，鲜嫩弹牙。",
+    "ingredients": [
+      "太湖鲜活青壳河虾（手工现剥）",
+      "杭州狮峰明前特级龙井茶",
+      "农家土鸡蛋清与花雕酒",
+      "头道冷压香油"
+    ],
+    "chefTip": "嫩绿龙井茶叶同样可食，佐少许镇江香醋提鲜，回味清甘悠长。",
+    "tags": ["茶香入馔", "每日手剥", "清雅爽口"]
+  }
+]

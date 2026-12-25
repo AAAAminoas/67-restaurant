@@ -1,0 +1,420 @@
+/* ==========================================================================
+   67餐厅 · 厨师品牌 / 品牌文化 / 联系方式 / 会员登录注册 样式 (brand.css)
+   ========================================================================== */
+
+/* 厨师品牌卡片 */
+.chefs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.chef-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.chef-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.chef-photo {
+  background: #EAE2D6;
+  min-height: 280px;
+}
+
+.chef-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.chef-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chef-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.chef-name-row h3 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+}
+
+.chef-title {
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.chef-bio {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.chef-meta-list {
+  font-size: 0.86rem;
+  color: var(--text-main);
+  margin-bottom: 14px;
+}
+
+.chef-meta-list li {
+  margin-bottom: 6px;
+}
+
+.chef-honors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* 品牌文化时间轴与画廊 */
+.about-story-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 48px;
+}
+
+.about-story-card p {
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  text-indent: 2em;
+  line-height: 1.95;
+}
+
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.timeline-item {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  padding: 24px 20px;
+  position: relative;
+}
+
+.timeline-year {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.timeline-item h4 {
+  font-family: var(--font-serif);
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.gallery-card-body {
+  padding: 18px 20px;
+}
+
+.gallery-card-body h4 {
+  font-family: var(--font-serif);
+  margin-bottom: 6px;
+}
+
+.gallery-card-body p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* 联系方式名片与表单 */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.business-card {
+  background: linear-gradient(145deg, #211D1A, #2A2420);
+  color: #FAF6F0;
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid rgba(196, 154, 82, 0.45);
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 24px;
+}
+
+.business-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(196, 154, 82, 0.3);
+}
+
+.business-card h2 {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  letter-spacing: 3px;
+}
+
+.business-card-list li {
+  margin-bottom: 14px;
+  font-size: 0.94rem;
+  color: rgba(250, 246, 240, 0.88);
+}
+
+.business-card-list strong {
+  color: var(--color-gold-light);
+  display: inline-block;
+  width: 82px;
+}
+
+.info-panel {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.info-panel h3 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  margin-bottom: 14px;
+  color: var(--color-primary);
+}
+
+.info-panel li {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.form-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-card h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--text-main);
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+  background: var(--bg-surface);
+  box-shadow: 0 0 0 3px rgba(168, 40, 32, 0.1);
+}
+
+.form-error {
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  margin-top: 4px;
+  min-height: 18px;
+}
+
+.guestbook-list {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.guestbook-item {
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+}
+
+.guestbook-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.guestbook-meta strong {
+  color: var(--text-main);
+}
+
+/* 会员登录与注册页 */
+.auth-section {
+  padding: 64px 0;
+}
+
+.auth-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-aside {
+  background: linear-gradient(155deg, #21302A, #1B1714);
+  color: #FAF6F0;
+  padding: 44px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.auth-aside h2 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  margin: 16px 0 14px;
+}
+
+.auth-perks li {
+  margin-bottom: 12px;
+  font-size: 0.92rem;
+  color: rgba(250, 246, 240, 0.84);
+}
+
+.auth-panel {
+  padding: 40px 36px;
+}
+
+.auth-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 24px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.auth-tab.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  font-weight: 700;
+}
+
+.auth-form {
+  display: none;
+}
+
+.auth-form.active {
+  display: block;
+}
+
+.auth-status-box {
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .chefs-grid,
+  .timeline-grid,
+  .gallery-grid,
+  .contact-layout,
+  .auth-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .chef-card {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

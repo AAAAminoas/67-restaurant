@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>酒水饮料 - 67餐厅</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-seal">67</span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">67餐厅</span>
+          <span class="brand-sub">Chinese Cuisine</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="dishes.html">推荐主菜</a>
+        <a href="drinks.html">酒水饮料</a>
+        <a href="services.html">其他服务</a>
+        <a href="chefs.html">厨师品牌</a>
+        <a href="about.html">品牌文化</a>
+        <a href="rules.html">预约须知</a>
+        <a href="contact.html">联系方式</a>
+      </nav>
+      <div class="header-actions">
+        <div id="auth-slot"><a href="auth.html" class="user-pill">会员登录 / 注册</a></div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="切换导航菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-content">
+        <span class="banner-kicker">TEA &amp; BEVERAGES</span>
+        <h1>酒水饮料 · 茗茶佳酿</h1>
+        <p>餐茶相佐，酒菜相宜。67餐厅精选产地功夫名茶、每日现熬古法饮品与陈年江南佳酿，明码标价，悉心标注冷热与佐餐建议。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-tabs" id="drink-category-tabs"></div>
+          <div class="search-box">
+            <select id="drink-sort-select" aria-label="按价格排序">
+              <option value="default">默认推荐排序</option>
+              <option value="asc">价格由低到高</option>
+              <option value="desc">价格由高到低</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="drinks-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">
+            <span class="brand-seal" style="width:34px;height:34px;font-size:1rem;">67</span>
+            <span>67餐厅</span>
+          </div>
+          <p style="font-size:0.9rem;line-height:1.8;">饮茶解腻，小酌怡情。未成年人请勿饮酒，酒后请勿驾车。</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">快捷导航</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">网站首页</a></li>
+            <li><a href="dishes.html">推荐主菜</a></li>
+            <li><a href="drinks.html">酒水饮料</a></li>
+            <li><a href="services.html">其他服务</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">品牌与服务</h4>
+          <ul class="footer-links">
+            <li><a href="chefs.html">厨师品牌</a></li>
+            <li><a href="about.html">品牌文化</a></li>
+            <li><a href="rules.html">会员预约须知</a></li>
+            <li><a href="contact.html">联系方式与预订</a></li>
+            <li><a href="auth.html">会员登录 / 注册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">门店名片</h4>
+          <ul class="footer-links">
+            <li>地址：<span id="footer-address">重庆市涪陵区聚贤大道67号</span></li>
+            <li>电话：<span id="footer-phone">023-6767-8867</span></li>
+            <li>邮箱：<span id="footer-email">service@restaurant67.cn</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 67餐厅 版权所有</span>
+        <span>价格均以堂食供应为准</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data-fallback.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/drinks.js" defer></script>
+</body>
+</html>
