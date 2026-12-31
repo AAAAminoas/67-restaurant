@@ -1,42 +1,43 @@
 /* ==========================================================================
-   67餐厅 · 公共样式表 (common.css)
-   新中式雅宴美学：宣纸暖白 × 朱砂印红 × 古铜金 × 黛墨深灰
+   67餐厅 · 公共样式表 (css/common.css)
+   宋代极简国风美学：生宣暖白 × 远山墨黛 × 朱砂印红 × 鎏金窗棂
    ========================================================================== */
 
 :root {
-  --bg-page: #FAF6F0;
-  --bg-surface: #FFFFFF;
-  --bg-soft: #F3ECE1;
-  --bg-dark: #1E1B18;
-  --bg-pine: #21302A;
+  --bg-page: #F7F3EB;
+  --bg-surface: #FCFBF8;
+  --bg-soft: #EFE9DD;
+  --bg-dark: #161311;
+  --bg-pine: #1B2823;
 
-  --color-primary: #A82820;
-  --color-primary-dark: #861D17;
-  --color-gold: #C49A52;
-  --color-gold-light: #DFC086;
+  --color-primary: #A6261E;
+  --color-primary-dark: #821B15;
+  --color-gold: #C29954;
+  --color-gold-light: #E2C48A;
 
-  --text-main: #221C18;
-  --text-secondary: #5F544B;
-  --text-muted: #8C8075;
-  --text-inverse: #FAF6F0;
+  --text-main: #1F1A17;
+  --text-secondary: #5B5046;
+  --text-muted: #8A7E72;
+  --text-inverse: #F7F3EB;
 
-  --border-subtle: rgba(196, 154, 82, 0.28);
-  --border-light: rgba(34, 28, 24, 0.08);
+  --border-subtle: rgba(194, 153, 84, 0.30);
+  --border-gold-strong: rgba(194, 153, 84, 0.55);
+  --border-light: rgba(31, 26, 23, 0.08);
 
-  --shadow-sm: 0 4px 14px rgba(34, 28, 24, 0.06);
-  --shadow-md: 0 10px 28px rgba(34, 28, 24, 0.10);
-  --shadow-lg: 0 18px 42px rgba(34, 28, 24, 0.16);
+  --shadow-sm: 0 4px 18px rgba(22, 19, 17, 0.05);
+  --shadow-md: 0 12px 32px rgba(22, 19, 17, 0.10);
+  --shadow-lg: 0 22px 52px rgba(22, 19, 17, 0.18);
 
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 18px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
 
   --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
   --font-sans: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --container-width: 1200px;
+  --container-width: 1220px;
   --header-height: 76px;
-  --transition: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *, *::before, *::after {
@@ -53,37 +54,25 @@ html {
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-page);
+  /* 细腻宣纸肌理微质感 */
+  background-image:
+    radial-gradient(rgba(194, 153, 84, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(31, 26, 23, 0.025) 1px, transparent 0);
+  background-size: 28px 28px, 18px 18px;
+  background-position: 0 0, 9px 9px;
   color: var(--text-main);
-  line-height: 1.7;
+  line-height: 1.75;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   -webkit-font-smoothing: antialiased;
 }
 
-main {
-  flex: 1;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-  transition: var(--transition);
-}
-
-ul, ol {
-  list-style: none;
-}
-
-button, input, textarea, select {
-  font-family: inherit;
-  font-size: inherit;
-}
+main { flex: 1; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; transition: var(--transition); }
+ul, ol { list-style: none; }
+button, input, textarea, select { font-family: inherit; font-size: inherit; }
 
 .container {
   width: 100%;
@@ -92,15 +81,28 @@ button, input, textarea, select {
   padding: 0 24px;
 }
 
-/* ---------- 顶部导航栏 ---------- */
+/* ---------- 优雅滚动入场动效 ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 顶部导航栏（单行不折行，鎏金细线收边） ---------- */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 1000;
   height: var(--header-height);
-  background: rgba(250, 246, 240, 0.94);
-  backdrop-filter: blur(12px);
+  background: rgba(247, 243, 235, 0.94);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 16px rgba(22, 19, 17, 0.04);
 }
 
 .header-inner {
@@ -108,102 +110,108 @@ button, input, textarea, select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
 }
 
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
   flex-shrink: 0;
 }
 
 .brand-seal {
-  width: 42px;
-  height: 42px;
-  border-radius: 8px;
-  background: var(--color-primary);
-  color: #FFF9F2;
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #B52B22, #8E1E17);
+  color: #FFF9F0;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.2rem;
+  font-size: 1.16rem;
   display: flex;
   align-items: center;
   justify-content: center;
   letter-spacing: 1px;
-  border: 1.5px solid #D9534F;
-  box-shadow: 0 4px 10px rgba(168, 40, 32, 0.25);
+  border: 1.5px solid rgba(255, 226, 184, 0.55);
+  box-shadow: 0 4px 12px rgba(166, 38, 30, 0.28), inset 0 0 0 2px rgba(130, 27, 21, 0.45);
 }
 
 .brand-text-wrap {
   display: flex;
   flex-direction: column;
-  line-height: 1.2;
+  line-height: 1.18;
 }
 
 .brand-title {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.22rem;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
   color: var(--text-main);
+  white-space: nowrap;
 }
 
 .brand-sub {
-  font-size: 0.7rem;
-  letter-spacing: 1.5px;
+  font-size: 0.64rem;
+  letter-spacing: 1.6px;
   color: var(--color-gold);
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
+  flex-wrap: nowrap;
 }
 
 .nav-links a {
-  padding: 8px 14px;
+  padding: 7px 11px;
   border-radius: var(--radius-sm);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: var(--text-secondary);
   font-weight: 500;
   position: relative;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--color-primary);
-  background: rgba(168, 40, 32, 0.06);
+  background: rgba(166, 38, 30, 0.06);
 }
 
 .nav-links a.active::after {
   content: "";
   position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 2px;
+  left: 11px;
+  right: 11px;
+  bottom: 1px;
   height: 2px;
   background: var(--color-primary);
-  border-radius: 2px;
 }
 
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+  flex-shrink: 0;
 }
 
 .user-pill {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
+  padding: 6px 13px;
   border-radius: 999px;
   border: 1px solid var(--border-subtle);
   background: var(--bg-surface);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   color: var(--text-main);
+  white-space: nowrap;
 }
 
 .user-pill:hover {
@@ -216,7 +224,7 @@ button, input, textarea, select {
   border: none;
   color: var(--color-primary);
   cursor: pointer;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   padding-left: 6px;
   border-left: 1px solid var(--border-light);
 }
@@ -233,7 +241,7 @@ button, input, textarea, select {
   cursor: pointer;
 }
 
-/* ---------- 通用按钮 ---------- */
+/* ---------- 通用按钮（克制雅致） ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -242,21 +250,24 @@ button, input, textarea, select {
   padding: 11px 24px;
   border-radius: var(--radius-sm);
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
+  letter-spacing: 1px;
   cursor: pointer;
   border: 1px solid transparent;
   transition: var(--transition);
+  white-space: nowrap;
 }
 
 .btn-primary {
-  background: var(--color-primary);
-  color: #FFFDF9;
+  background: linear-gradient(135deg, #A6261E, #8C1E17);
+  color: #FFFDF8;
+  border-color: rgba(226, 196, 138, 0.35);
 }
 
 .btn-primary:hover {
-  background: var(--color-primary-dark);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(168, 40, 32, 0.28);
+  background: linear-gradient(135deg, #B92C23, #96211A);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(166, 38, 30, 0.32);
 }
 
 .btn-outline {
@@ -267,51 +278,55 @@ button, input, textarea, select {
 
 .btn-outline:hover {
   background: var(--color-primary);
-  color: #FFFDF9;
+  color: #FFFDF8;
 }
 
 .btn-gold {
-  background: var(--color-gold);
-  color: #1E1B18;
+  background: linear-gradient(135deg, #CFA65F, #B38840);
+  color: #161311;
+  font-weight: 600;
 }
 
 .btn-gold:hover {
-  background: #B48A42;
-  transform: translateY(-1px);
+  background: linear-gradient(135deg, #DDB671, #C2964B);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(194, 153, 84, 0.34);
 }
 
 .btn-light {
-  background: rgba(255, 255, 255, 0.14);
-  color: #FFFDF9;
-  border-color: rgba(255, 255, 255, 0.45);
-  backdrop-filter: blur(6px);
+  background: rgba(255, 253, 248, 0.08);
+  color: #FFFDF8;
+  border-color: rgba(226, 196, 138, 0.55);
+  backdrop-filter: blur(8px);
 }
 
 .btn-light:hover {
-  background: rgba(255, 255, 255, 0.26);
+  background: rgba(226, 196, 138, 0.2);
+  border-color: var(--color-gold-light);
 }
 
 .btn-sm {
-  padding: 7px 16px;
-  font-size: 0.88rem;
+  padding: 7px 15px;
+  font-size: 0.86rem;
 }
 
-/* ---------- 通用页面横幅 (子页面 Hero) ---------- */
+/* ---------- 子页面横幅 ---------- */
 .page-banner {
   position: relative;
-  background: linear-gradient(135deg, #1E1B18 0%, #2D231E 55%, #21302A 100%);
+  background: linear-gradient(135deg, #161311 0%, #261E19 52%, #1B2823 100%);
   color: var(--text-inverse);
-  padding: 68px 0 58px;
+  padding: 72px 0 60px;
   overflow: hidden;
-  border-bottom: 3px solid var(--color-gold);
+  border-bottom: 2px solid var(--color-gold);
 }
 
 .page-banner::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(circle at 20% 30%, rgba(196, 154, 82, 0.16), transparent 45%),
-                    radial-gradient(circle at 85% 70%, rgba(168, 40, 32, 0.20), transparent 45%);
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(194, 153, 84, 0.16), transparent 46%),
+    radial-gradient(circle at 84% 70%, rgba(166, 38, 30, 0.18), transparent 46%);
   pointer-events: none;
 }
 
@@ -323,8 +338,8 @@ button, input, textarea, select {
 
 .banner-kicker {
   display: inline-block;
-  font-size: 0.82rem;
-  letter-spacing: 3px;
+  font-size: 0.78rem;
+  letter-spacing: 3.5px;
   color: var(--color-gold-light);
   text-transform: uppercase;
   margin-bottom: 10px;
@@ -334,68 +349,71 @@ button, input, textarea, select {
   font-family: var(--font-serif);
   font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 3.5px;
   margin-bottom: 14px;
 }
 
 .page-banner p {
-  color: rgba(250, 246, 240, 0.82);
-  font-size: 1.02rem;
-  line-height: 1.8;
+  color: rgba(247, 243, 235, 0.82);
+  font-size: 1rem;
+  line-height: 1.85;
 }
 
-/* ---------- 通用区块标题 ---------- */
+/* ---------- 通用区块标题（计白当黑） ---------- */
 .section {
-  padding: 72px 0;
+  padding: 84px 0;
 }
 
 .section-soft {
-  background: var(--bg-soft);
+  background: linear-gradient(180deg, rgba(239, 233, 221, 0.65) 0%, rgba(247, 243, 235, 0.9) 100%);
+  border-top: 1px solid rgba(194, 153, 84, 0.18);
+  border-bottom: 1px solid rgba(194, 153, 84, 0.18);
 }
 
 .section-header {
   text-align: center;
   max-width: 660px;
-  margin: 0 auto 44px;
+  margin: 0 auto 48px;
 }
 
 .section-kicker {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-size: 0.82rem;
-  letter-spacing: 3px;
+  gap: 12px;
+  font-size: 0.8rem;
+  letter-spacing: 3.5px;
   color: var(--color-primary);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   font-weight: 600;
 }
 
 .section-kicker::before,
 .section-kicker::after {
   content: "";
-  width: 24px;
+  width: 28px;
   height: 1px;
-  background: var(--color-gold);
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
 }
 
 .section-title {
   font-family: var(--font-serif);
-  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
   color: var(--text-main);
-  letter-spacing: 2px;
-  margin-bottom: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
 }
 
 .section-desc {
   color: var(--text-secondary);
-  font-size: 0.98rem;
+  font-size: 0.96rem;
+  line-height: 1.85;
 }
 
 /* ---------- 通用卡片与标签 ---------- */
 .card {
   background: var(--bg-surface);
   border-radius: var(--radius-md);
-  border: 1px solid var(--border-light);
+  border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
   transition: var(--transition);
@@ -404,22 +422,22 @@ button, input, textarea, select {
 .card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-md);
-  border-color: var(--border-subtle);
+  border-color: var(--border-gold-strong);
 }
 
 .badge {
   display: inline-block;
   padding: 3px 10px;
-  border-radius: 999px;
-  font-size: 0.78rem;
+  border-radius: 3px;
+  font-size: 0.76rem;
   font-weight: 600;
-  background: rgba(168, 40, 32, 0.1);
+  background: rgba(166, 38, 30, 0.1);
   color: var(--color-primary);
 }
 
 .badge-gold {
-  background: rgba(196, 154, 82, 0.18);
-  color: #8A6525;
+  background: rgba(194, 153, 84, 0.18);
+  color: #825E20;
 }
 
 .price-tag {
@@ -437,30 +455,14 @@ button, input, textarea, select {
   margin-left: 3px;
 }
 
-/* ---------- 协议提示横幅 (file:// 提醒) ---------- */
-.protocol-banner {
-  background: #FFF3CD;
-  color: #664D03;
-  border-bottom: 1px solid #FFECB5;
-  padding: 12px 20px;
-  font-size: 0.9rem;
-  text-align: center;
-}
-
-.protocol-banner code {
-  background: rgba(0, 0, 0, 0.08);
-  padding: 2px 6px;
-  border-radius: 4px;
-}
-
-/* ---------- Toast 提示 ---------- */
+/* ---------- Toast ---------- */
 .toast {
   position: fixed;
   right: 24px;
   bottom: 24px;
   z-index: 2000;
   background: var(--bg-dark);
-  color: #FFFDF9;
+  color: #FFFDF8;
   padding: 12px 20px;
   border-radius: var(--radius-sm);
   border-left: 4px solid var(--color-gold);
@@ -472,22 +474,19 @@ button, input, textarea, select {
   transition: var(--transition);
 }
 
-.toast.show {
-  opacity: 1;
-  transform: translateY(0);
-}
+.toast.show { opacity: 1; transform: translateY(0); }
 
 /* ---------- 页脚 ---------- */
 .site-footer {
   background: var(--bg-dark);
-  color: rgba(250, 246, 240, 0.78);
-  padding: 56px 0 28px;
-  border-top: 3px solid var(--color-gold);
+  color: rgba(247, 243, 235, 0.78);
+  padding: 60px 0 30px;
+  border-top: 2px solid var(--color-gold);
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.6fr 1fr 1fr 1.25fr;
   gap: 36px;
   margin-bottom: 40px;
 }
@@ -495,7 +494,7 @@ button, input, textarea, select {
 .footer-brand-title {
   font-family: var(--font-serif);
   font-size: 1.4rem;
-  color: #FFFDF9;
+  color: #FFFDF8;
   margin-bottom: 12px;
   display: flex;
   align-items: center;
@@ -505,33 +504,27 @@ button, input, textarea, select {
 .footer-heading {
   font-family: var(--font-serif);
   color: var(--color-gold-light);
-  font-size: 1.05rem;
+  font-size: 1.04rem;
   margin-bottom: 14px;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
 }
 
-.footer-links li {
-  margin-bottom: 8px;
-  font-size: 0.92rem;
-}
-
-.footer-links a:hover {
-  color: var(--color-gold-light);
-}
+.footer-links li { margin-bottom: 8px; font-size: 0.9rem; }
+.footer-links a:hover { color: var(--color-gold-light); }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(194, 153, 84, 0.18);
   padding-top: 22px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  font-size: 0.85rem;
-  color: rgba(250, 246, 240, 0.56);
+  font-size: 0.84rem;
+  color: rgba(247, 243, 235, 0.54);
 }
 
 /* ---------- 响应式适配 ---------- */
-@media (max-width: 980px) {
+@media (max-width: 1120px) {
   .nav-toggle {
     display: inline-flex;
     align-items: center;
@@ -553,21 +546,11 @@ button, input, textarea, select {
     box-shadow: var(--shadow-md);
   }
 
-  .nav-links.open {
-    display: flex;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
+  .nav-links.open { display: flex; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .section {
-    padding: 52px 0;
-  }
+  .footer-grid { grid-template-columns: 1fr; }
+  .section { padding: 56px 0; }
 }

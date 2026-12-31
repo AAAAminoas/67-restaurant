@@ -1,59 +1,131 @@
 /* ==========================================================================
-   67餐厅 · 首页专属样式 (home.css)
+   67餐厅 · 首页国风雅宴美学样式 (css/home.css)
+   宋画立轴构图 × 竖排题字 × 窗棂双框 × 线装菜单 × 计白当黑
    ========================================================================== */
 
+/* ---------- 首屏 Hero：宋画长卷意境 ---------- */
 .hero {
   position: relative;
-  min-height: 580px;
+  min-height: min(88vh, 760px);
   display: flex;
   align-items: center;
-  color: #FFFDF9;
-  background-color: #1B1714;
-  background-size: cover;
-  background-position: center;
+  color: #FAF6EE;
+  background-color: #120F0D;
   overflow: hidden;
+}
+
+.hero-bg-photo {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center right;
+  transform: scale(1.04);
+  animation: heroBreathe 22s ease-in-out infinite alternate;
+}
+
+@keyframes heroBreathe {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.08); }
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(95deg, rgba(22, 18, 15, 0.88) 0%, rgba(22, 18, 15, 0.62) 52%, rgba(22, 18, 15, 0.34) 100%);
+  background:
+    linear-gradient(96deg, rgba(16, 13, 11, 0.94) 0%, rgba(18, 15, 13, 0.78) 44%, rgba(16, 13, 11, 0.28) 76%, rgba(16, 13, 11, 0.45) 100%),
+    linear-gradient(to top, rgba(16, 13, 11, 0.85) 0%, transparent 28%);
+}
+
+/* 宋式极简窗棂四角细框 */
+.hero-lattice-frame {
+  position: absolute;
+  inset: 24px;
+  border: 1px solid rgba(226, 196, 138, 0.22);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hero-lattice-frame::before,
+.hero-lattice-frame::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: var(--color-gold-light);
+  border-style: solid;
+}
+
+.hero-lattice-frame::before {
+  top: -1px;
+  left: -1px;
+  border-width: 2px 0 0 2px;
+}
+
+.hero-lattice-frame::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 2px 2px 0;
+}
+
+.hero-inner-grid {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1.2fr auto;
+  align-items: center;
+  gap: 48px;
+  padding: 88px 0 96px;
 }
 
 .hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 680px;
-  padding: 72px 0;
+  max-width: 620px;
 }
 
 .hero-seal-tag {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(196, 154, 82, 0.22);
-  border: 1px solid rgba(196, 154, 82, 0.55);
+  gap: 10px;
+  padding: 6px 16px;
+  border: 1px solid rgba(226, 196, 138, 0.48);
+  background: rgba(22, 19, 17, 0.56);
   color: var(--color-gold-light);
-  font-size: 0.86rem;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
+  font-size: 0.84rem;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-seal-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--color-primary);
+  transform: rotate(45deg);
 }
 
 .hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-size: clamp(2.25rem, 3.9vw, 3.3rem);
+  font-weight: 700;
   line-height: 1.22;
   letter-spacing: 4px;
   margin-bottom: 18px;
+  color: #FFFDF8;
+  text-shadow: 0 10px 32px rgba(0, 0, 0, 0.55);
+}
+
+.hero-divider {
+  width: 84px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-gold-light), transparent);
+  margin-bottom: 22px;
 }
 
 .hero-lead {
-  font-size: 1.08rem;
-  color: rgba(250, 246, 240, 0.88);
-  margin-bottom: 32px;
-  max-width: 560px;
+  font-size: 1.04rem;
+  color: rgba(247, 243, 235, 0.84);
+  line-height: 1.95;
+  margin-bottom: 36px;
+  max-width: 540px;
 }
 
 .hero-actions {
@@ -62,11 +134,86 @@
   gap: 14px;
 }
 
-/* 亮点数据条 */
+/* 右侧竖排国风题字卷轴 */
+.hero-vertical-scroll {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px 20px;
+  background: rgba(18, 15, 13, 0.46);
+  border: 1px solid rgba(226, 196, 138, 0.28);
+  backdrop-filter: blur(8px);
+}
+
+.vertical-poem {
+  writing-mode: vertical-rl;
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  letter-spacing: 8px;
+  color: #FFFDF8;
+  line-height: 1.9;
+}
+
+.vertical-poem-sub {
+  writing-mode: vertical-rl;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  letter-spacing: 5px;
+  color: var(--color-gold-light);
+  padding-top: 22px;
+  border-left: 1px solid rgba(226, 196, 138, 0.3);
+  padding-left: 14px;
+}
+
+.vertical-red-stamp {
+  writing-mode: vertical-rl;
+  background: var(--color-primary);
+  color: #FFF8EE;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 4px;
+  padding: 10px 6px;
+  border: 1px solid rgba(255, 224, 180, 0.5);
+  box-shadow: 0 6px 18px rgba(166, 38, 30, 0.42);
+  align-self: flex-end;
+}
+
+/* 底部展卷提示 */
+.hero-scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(226, 196, 138, 0.78);
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  letter-spacing: 4px;
+}
+
+.hero-scroll-line {
+  width: 1px;
+  height: 28px;
+  background: linear-gradient(to bottom, var(--color-gold-light), transparent);
+  animation: scrollDrop 2s ease-in-out infinite;
+}
+
+@keyframes scrollDrop {
+  0%, 100% { transform: scaleY(0.5); opacity: 0.4; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+/* ---------- 暗墨鎏金牌匾数据条 ---------- */
 .stats-strip {
-  background: var(--bg-surface);
-  border-bottom: 1px solid var(--border-subtle);
-  padding: 28px 0;
+  background: linear-gradient(90deg, #161311, #221C18, #161311);
+  border-top: 1px solid rgba(194, 153, 84, 0.35);
+  border-bottom: 2px solid var(--color-gold);
+  padding: 32px 0;
 }
 
 .stats-grid {
@@ -85,304 +232,308 @@
   content: "";
   position: absolute;
   right: 0;
-  top: 20%;
-  bottom: 20%;
+  top: 18%;
+  bottom: 18%;
   width: 1px;
-  background: var(--border-subtle);
+  background: linear-gradient(to bottom, transparent, rgba(226, 196, 138, 0.35), transparent);
 }
 
 .stat-number {
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 2.15rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--color-gold-light);
   line-height: 1.2;
+  letter-spacing: 1px;
 }
 
 .stat-label {
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  margin-top: 4px;
+  font-size: 0.86rem;
+  color: rgba(247, 243, 235, 0.72);
+  margin-top: 6px;
+  letter-spacing: 1px;
 }
 
-/* 品牌简介双栏 */
+/* ---------- 品牌渊源：宋式窗棂双框与不对称留白 ---------- */
 .story-grid {
   display: grid;
   grid-template-columns: 1.05fr 1fr;
-  gap: 48px;
+  gap: 58px;
   align-items: center;
+}
+
+.story-media-frame {
+  position: relative;
+  padding: 14px;
+  border: 1px solid var(--border-gold-strong);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.story-media-frame::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(194, 153, 84, 0.28);
+  pointer-events: none;
+  z-index: 2;
 }
 
 .story-media {
   position: relative;
-  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: var(--shadow-lg);
-  border: 1px solid var(--border-subtle);
 }
 
 .story-media img {
   width: 100%;
-  height: 390px;
+  height: 410px;
   object-fit: cover;
+  transition: transform 0.9s ease;
 }
 
-.story-caption {
+.story-media-frame:hover .story-media img {
+  transform: scale(1.04);
+}
+
+.story-vertical-tag {
   position: absolute;
-  left: 20px;
-  bottom: 20px;
-  background: rgba(30, 27, 24, 0.82);
+  right: 22px;
+  top: 22px;
+  z-index: 3;
+  writing-mode: vertical-rl;
+  background: rgba(22, 19, 17, 0.84);
   color: var(--color-gold-light);
-  padding: 10px 16px;
-  border-radius: var(--radius-sm);
+  border: 1px solid rgba(226, 196, 138, 0.5);
+  padding: 14px 10px;
   font-family: var(--font-serif);
-  font-size: 0.92rem;
-  letter-spacing: 1.5px;
+  font-size: 0.94rem;
+  letter-spacing: 4px;
+  backdrop-filter: blur(6px);
 }
 
 .story-text h2 {
   font-family: var(--font-serif);
-  font-size: 2rem;
-  margin: 10px 0 18px;
-  letter-spacing: 2px;
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
+  margin: 10px 0 20px;
+  letter-spacing: 3px;
 }
 
 .story-text p {
   color: var(--text-secondary);
-  margin-bottom: 20px;
-  line-height: 1.9;
+  margin-bottom: 24px;
+  line-height: 2;
+  font-size: 0.98rem;
 }
 
 .story-pillars {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
-  margin-bottom: 26px;
+  margin-bottom: 30px;
 }
 
 .pillar-box {
+  position: relative;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  padding: 14px 12px;
+  border-top: 2px solid var(--color-primary);
+  padding: 18px 12px;
   text-align: center;
+  overflow: hidden;
+}
+
+.pillar-box::after {
+  content: attr(data-char);
+  position: absolute;
+  right: 6px;
+  bottom: -8px;
+  font-family: var(--font-serif);
+  font-size: 3.2rem;
+  color: rgba(194, 153, 84, 0.12);
+  line-height: 1;
+  pointer-events: none;
 }
 
 .pillar-box strong {
   display: block;
   font-family: var(--font-serif);
-  color: var(--color-primary);
+  font-size: 1.04rem;
+  color: var(--text-main);
   margin-bottom: 4px;
-}
-
-.pillar-box span {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-}
-
-/* 精选菜品网格 */
-.home-dishes-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
-}
-
-.dish-card-img-wrap {
-  position: relative;
-  height: 220px;
-  overflow: hidden;
-  background: #EAE2D6;
-}
-
-.dish-card-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
-
-.card:hover .dish-card-img-wrap img {
-  transform: scale(1.06);
-}
-
-.dish-card-badge {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  background: rgba(168, 40, 32, 0.92);
-  color: #FFFDF9;
-  font-size: 0.78rem;
-  padding: 4px 11px;
-  border-radius: 4px;
   letter-spacing: 1px;
 }
 
-.dish-card-body {
-  padding: 20px;
+.pillar-box span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
 }
 
-.dish-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 10px;
-  margin-bottom: 8px;
-}
-
-.dish-card-title {
-  font-family: var(--font-serif);
-  font-size: 1.2rem;
-  color: var(--text-main);
-}
-
-.dish-card-desc {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin-bottom: 16px;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.dish-card-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: 12px;
-  border-top: 1px dashed var(--border-subtle);
-}
-
-/* 饮品与服务双模块推荐 */
+/* ---------- 线装雅菜单：茶酒与甜点双栏 ---------- */
 .feature-split-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
+  gap: 32px;
 }
 
 .feature-panel {
+  position: relative;
   background: var(--bg-surface);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-subtle);
-  padding: 28px;
+  border: 1px solid var(--border-gold-strong);
+  padding: 34px 32px;
   box-shadow: var(--shadow-sm);
 }
 
+.feature-panel::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(194, 153, 84, 0.22);
+  pointer-events: none;
+}
+
 .feature-panel-head {
+  position: relative;
+  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 20px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .feature-panel-head h3 {
   font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-size: 1.4rem;
+  letter-spacing: 2px;
 }
 
 .mini-item {
+  position: relative;
+  z-index: 1;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
-  padding: 12px 0;
-  border-bottom: 1px dashed var(--border-light);
+  padding: 14px 0;
+  border-bottom: 1px dashed rgba(194, 153, 84, 0.34);
 }
 
-.mini-item:last-child {
-  border-bottom: none;
-}
+.mini-item:last-child { border-bottom: none; }
 
 .mini-item img {
-  width: 72px;
-  height: 72px;
-  border-radius: var(--radius-sm);
+  width: 76px;
+  height: 76px;
+  border-radius: 4px;
   object-fit: cover;
+  border: 1px solid var(--border-subtle);
   flex-shrink: 0;
 }
 
-.mini-item-info {
-  flex: 1;
-}
+.mini-item-info { flex: 1; min-width: 0; }
 
 .mini-item-info h4 {
   font-family: var(--font-serif);
-  font-size: 1.02rem;
+  font-size: 1.06rem;
+  letter-spacing: 1px;
   margin-bottom: 4px;
 }
 
 .mini-item-info p {
   font-size: 0.84rem;
   color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-/* 首页名厨与评价 */
+/* ---------- 食客口碑（宣纸评鉴卡） ---------- */
 .reviews-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 26px;
 }
 
 .review-card {
+  position: relative;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 26px;
+  border-top: 3px solid var(--color-gold);
+  padding: 30px 26px 26px;
   box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.review-card::before {
+  content: "“";
+  position: absolute;
+  right: 18px;
+  top: 8px;
+  font-family: var(--font-serif);
+  font-size: 4.5rem;
+  color: rgba(194, 153, 84, 0.18);
+  line-height: 1;
 }
 
 .review-stars {
   color: var(--color-gold);
-  letter-spacing: 2px;
-  margin-bottom: 12px;
+  letter-spacing: 3px;
+  font-size: 0.92rem;
+  margin-bottom: 14px;
 }
 
 .review-text {
   color: var(--text-secondary);
   font-size: 0.94rem;
-  margin-bottom: 16px;
-  line-height: 1.8;
+  margin-bottom: 18px;
+  line-height: 1.9;
 }
 
 .review-author {
   font-family: var(--font-serif);
   font-weight: 700;
   color: var(--text-main);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
 }
 
-/* 底部预订号召横幅 */
+/* ---------- 底部雅宴号召横幅 ---------- */
 .cta-band {
-  background: linear-gradient(120deg, var(--bg-pine), #1B2420);
-  color: #FFFDF9;
-  padding: 58px 0;
+  position: relative;
+  background: linear-gradient(125deg, #192520 0%, #141210 55%, #231915 100%);
+  color: #FFFDF8;
+  padding: 72px 0;
   text-align: center;
+  border-top: 1px solid rgba(194, 153, 84, 0.35);
 }
 
 .cta-band h2 {
   font-family: var(--font-serif);
-  font-size: 2rem;
-  letter-spacing: 3px;
-  margin-bottom: 12px;
+  font-size: clamp(1.85rem, 3.2vw, 2.4rem);
+  letter-spacing: 4px;
+  margin-bottom: 14px;
 }
 
 .cta-band p {
-  color: rgba(250, 246, 240, 0.8);
-  margin-bottom: 26px;
+  color: rgba(247, 243, 235, 0.78);
+  margin-bottom: 30px;
+  font-size: 0.98rem;
 }
 
 @media (max-width: 960px) {
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .story-grid,
-  .home-dishes-grid,
-  .feature-split-grid,
-  .reviews-grid {
+  .hero-inner-grid {
     grid-template-columns: 1fr;
+    padding: 64px 0 80px;
   }
-  .stat-item::after {
+  .hero-vertical-scroll {
     display: none;
   }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .story-grid, .feature-split-grid, .reviews-grid { grid-template-columns: 1fr; }
+  .stat-item::after { display: none; }
 }

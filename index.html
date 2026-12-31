@@ -41,35 +41,57 @@
   </header>
 
   <main>
-    <!-- 主视觉 Hero -->
-    <section class="hero" style="background-image: url('images/hero-banquet.jpg');">
+    <!-- 主视觉 Hero：宋画立轴 × 竖排书法题字 -->
+    <section class="hero">
+      <div class="hero-bg-photo" style="background-image: url('images/hero-guofeng.jpg');"></div>
       <div class="hero-overlay"></div>
-      <div class="container hero-content">
-        <span class="hero-seal-tag">始于 2018 · 东方食韵中餐馆</span>
-        <h1>陆离百味 · 柒时雅宴</h1>
-        <p class="hero-lead">
-          67餐厅取意“六味调和，七分火候”。严选山海时令鲜材，融汇江南杭帮、川渝风味、京鲁名肴与粤式鲜味，邀您共赴一场有温度的中华至味之约。
-        </p>
-        <div class="hero-actions">
-          <a href="dishes.html" class="btn btn-primary">探索招牌主菜</a>
-          <a href="contact.html#reservation" class="btn btn-light">预约雅座包厢</a>
+      <div class="hero-lattice-frame" aria-hidden="true"></div>
+
+      <div class="container hero-inner-grid">
+        <div class="hero-content">
+          <span class="hero-seal-tag">
+            <span class="hero-seal-dot" aria-hidden="true"></span>
+            始于 2018 · 会员制新中式私房雅宴
+          </span>
+          <h1>陆离百味 · 柒时雅宴</h1>
+          <div class="hero-divider" aria-hidden="true"></div>
+          <p class="hero-lead">
+            67餐厅取意“六味调和，七分火候”。严选山海时令鲜材，融汇江南杭帮、川渝风味、京鲁名肴与粤式鲜味，在宣纸与灯影间，邀您共赴一场克制而丰盈的东方至味之约。
+          </p>
+          <div class="hero-actions">
+            <a href="#signature-showcase" class="btn btn-primary">滚轮赏味招牌菜</a>
+            <a href="rules.html" class="btn btn-light">查阅会员预约须知</a>
+          </div>
         </div>
+
+        <aside class="hero-vertical-scroll" aria-label="中式题字">
+          <div class="vertical-poem">六味调和，七分火候</div>
+          <div class="vertical-poem-sub">不时不食 · 以味会友</div>
+          <div class="vertical-red-stamp">陆柒雅宴</div>
+        </aside>
       </div>
+
+      <a href="#brand-story" class="hero-scroll-cue" aria-label="向下展卷">
+        <span>向下展卷</span>
+        <span class="hero-scroll-line" aria-hidden="true"></span>
+      </a>
     </section>
 
-    <!-- 品牌亮点数据条 -->
+    <!-- 暗墨鎏金牌匾数据条 -->
     <section class="stats-strip">
       <div class="container">
         <div class="stats-grid" id="home-stats"></div>
       </div>
     </section>
 
-    <!-- 品牌故事简介 -->
-    <section class="section">
-      <div class="container story-grid">
-        <div class="story-media">
-          <img src="images/interior-hall.jpg" alt="67餐厅宋韵雅座大厅">
-          <span class="story-caption">松烟雅座 · 闹中取静的东方食境</span>
+    <!-- 品牌故事简介：宋式窗棂双框 -->
+    <section class="section" id="brand-story">
+      <div class="container story-grid reveal">
+        <div class="story-media-frame">
+          <div class="story-media">
+            <img src="images/interior-hall.jpg" alt="67餐厅宋韵雅座大厅">
+            <span class="story-vertical-tag">松烟雅座 · 东方食境</span>
+          </div>
         </div>
         <div class="story-text">
           <span class="section-kicker">品牌渊源</span>
@@ -78,15 +100,15 @@
             “67餐厅”坚持每日清晨直采山海鲜蔬，沿用古法吊汤与明火猛灶工艺，让每一道中式佳肴既有传统烟火气，又不失雅致格调。
           </p>
           <div class="story-pillars">
-            <div class="pillar-box">
+            <div class="pillar-box" data-char="源">
               <strong>产地溯源</strong>
               <span>每日鲜活直达</span>
             </div>
-            <div class="pillar-box">
+            <div class="pillar-box" data-char="火">
               <strong>古法明火</strong>
               <span>现点现烹锅气</span>
             </div>
-            <div class="pillar-box">
+            <div class="pillar-box" data-char="匠">
               <strong>名厨主理</strong>
               <span>二十年匠心掌勺</span>
             </div>
@@ -122,7 +144,7 @@
 
     <!-- 酒水茶饮与甜点主食双栏速览 -->
     <section class="section">
-      <div class="container">
+      <div class="container reveal">
         <div class="section-header">
           <span class="section-kicker">茶酒与雅点</span>
           <h2 class="section-title">佳酿茗茶 · 餐后甜点与主食</h2>
@@ -149,7 +171,7 @@
 
     <!-- 食客口碑 -->
     <section class="section section-soft">
-      <div class="container">
+      <div class="container reveal">
         <div class="section-header">
           <span class="section-kicker">食客口碑</span>
           <h2 class="section-title">来自八方来客的真实赞誉</h2>

@@ -381,16 +381,16 @@
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .depth-dot-btn {
-  padding: 6px 14px;
+  padding: 5px 11px;
   border-radius: 999px;
   border: 1px solid rgba(196, 154, 82, 0.28);
   background: rgba(255, 255, 255, 0.04);
   color: rgba(250, 246, 240, 0.68);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   cursor: pointer;
   transition: var(--transition);
 }
